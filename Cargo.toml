@@ -1,0 +1,16 @@
+[package]
+name = "aes256"
+version = "1.0.0"
+edition = "2021"
+authors = ["Your Name <you@example.com>"]
+description = "A comprehensive, well-documented AES-256 encryption implementation in Rust for educational purposes"
+license = "MIT"
+repository = "https://github.com/yourusername/aes256"
+readme = "README.md"
+keywords = ["aes", "aes-256", "encryption", "cryptography", "educational"]
+categories = ["cryptography", "encoding"]
+
+[dependencies]
+
+[dev-dependencies]
+hex = "0.4"
